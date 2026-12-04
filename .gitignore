@@ -1,0 +1,22 @@
+# Vivado generated files
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.vcd
+*.vpd
+*.dcp
+*.bit
+*.ltx
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+
+# GHDL and local files
+work-obj*.cf
+*.o
+.DS_Store
